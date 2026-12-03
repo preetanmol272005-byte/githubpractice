@@ -1,0 +1,3 @@
+Day 1: Linux Fundamentals - Completed
+Day 2: Git and GitHub - Practicing
+Day 3: Docker - Upcoming
